@@ -222,4 +222,4 @@ class SpeechBubbleWidget(QWidget):
         if event.key() == Qt.Key.Key_Escape or event.key() == Qt.Key.Key_Q:
             self.close()
             if os.name == "posix":
-                sys.exit()
+                QApplication.instance().quit()
